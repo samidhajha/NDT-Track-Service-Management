@@ -23,6 +23,23 @@ The platform demonstrates how service operations, customer complaints, task allo
 2. **Field Engineer** – Access assigned jobs and update inspection activities.
 3. **Customer** – Raise service requests and track their status.
 
+## Application Screenshots
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### Task Queue
+![Task Queue](screenshots/task-queue.png)
+
+### Field Engineer Portal
+![Engineer Portal](screenshots/engineer-portal.png)
+
+### Customer Portal
+![Customer Portal](screenshots/customer-portal.png)
+
+### Reports & Analytics
+![Reports](screenshots/reports.png)
+
 ## Technology Stack
 
 - **Frontend:** React 19, TypeScript
